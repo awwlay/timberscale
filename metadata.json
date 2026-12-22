@@ -1,0 +1,8 @@
+{
+  "name": "TimberScale",
+  "description": "Upload a furniture photo to identify wooden components, estimate part dimensions, and calculate cubic feet and board feet of lumber.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
